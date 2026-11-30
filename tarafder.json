@@ -2,22 +2,22 @@
   "name": "Tarafder",
   "children": [
     {
-      "name": "ShofotUllah",
+      "name": "Shofot Ullah",
       "children": [
         {
-          "name": "AbedAli",
+          "name": "Abed Ali",
           "children": [
             {
-              "name": "AbdulKhalek",
+              "name": "Abdul Khalek",
               "children": [
                 {
-                  "name": "AbdulHai"
+                  "name": "Abdul Hai"
                 },
                 {
                   "name": "Abdullah",
                   "children": [
                     {
-                      "name": "AbuHanifa"
+                      "name": "Abu Hanifa"
                     },
                     {
                       "name": "Jubayer"
@@ -37,7 +37,7 @@
                       "name": "Usman",
                       "children": [
                         {
-                          "name": "AbuSufian"
+                          "name": "Abu Sufian"
                         }
                       ]
                     }
@@ -46,10 +46,10 @@
               ]
             },
             {
-              "name": "JalalUddin",
+              "name": "Jalal Uddin",
               "children": [
                 {
-                  "name": "AfsarUddin",
+                  "name": "Afsar Uddin",
                   "children": [
                     {
                       "name": "Fazlu"
@@ -90,7 +90,7 @@
                           "name": "Sajib"
                         },
                         {
-                          "name": "ShahAlam",
+                          "name": "Shah Alam",
                           "children": [
                             {
                               "name": "Soif"
@@ -127,7 +127,7 @@
                   ]
                 },
                 {
-                  "name": "NurulIslam",
+                  "name": "Nurul Islam",
                   "children": [
                     {
                       "name": "Rasel"
@@ -137,13 +137,13 @@
               ]
             },
             {
-              "name": "ShamsUddin",
+              "name": "Shams Uddin",
               "children": [
                 {
-                  "name": "JamalUddin"
+                  "name": "Jamal Uddin"
                 },
                 {
-                  "name": "NurulIslam",
+                  "name": "Nurul Islam",
                   "children": [
                     {
                       "name": "Monju",
@@ -164,10 +164,10 @@
               ]
             },
             {
-              "name": "ShofirUddin",
+              "name": "Shofir Uddin",
               "children": [
                 {
-                  "name": "AbdusSamad",
+                  "name": "Abdus Samad",
                   "children": [
                     {
                       "name": "Ayub",
@@ -223,7 +223,7 @@
                   ]
                 },
                 {
-                  "name": "SikandarAli",
+                  "name": "Sikandar Ali",
                   "children": [
                     {
                       "name": "Sayeed"
@@ -249,10 +249,10 @@
           ]
         },
         {
-          "name": "EkendAli",
+          "name": "Ekend Ali",
           "children": [
             {
-              "name": "AbdulHamid"
+              "name": "Abdul Hamid"
             },
             {
               "name": "Nidu",
@@ -292,12 +292,12 @@
                       "name": "Biplob"
                     },
                     {
-                      "name": "BiplobChotoVai"
+                      "name": "Biplob Choto Vai"
                     }
                   ]
                 },
                 {
-                  "name": "NurulAmin",
+                  "name": "Nurul Amin",
                   "children": [
                     {
                       "name": "1"
@@ -307,7 +307,7 @@
               ]
             },
             {
-              "name": "OhedAli",
+              "name": "Ohed Ali",
               "children": [
                 {
                   "name": "Aurangajeb"
@@ -323,13 +323,13 @@
           ]
         },
         {
-          "name": "RojobAli"
+          "name": "Rojob Ali"
         },
         {
-          "name": "SamanAli",
+          "name": "Saman Ali",
           "children": [
             {
-              "name": "AbdusSamad",
+              "name": "Abdus Samad",
               "children": [
                 {
                   "name": "Hasan",
@@ -372,7 +372,7 @@
               ]
             },
             {
-              "name": "HashemAli",
+              "name": "Hashem Ali",
               "children": [
                 {
                   "name": "Forhad",
@@ -391,13 +391,13 @@
                   ]
                 },
                 {
-                  "name": "SukkurAli",
+                  "name": "Sukkur Ali",
                   "children": [
                     {
                       "name": "Biddut"
                     },
                     {
-                      "name": "BiddutVai"
+                      "name": "Biddut Vai"
                     }
                   ]
                 }
@@ -407,7 +407,7 @@
               "name": "Husha"
             },
             {
-              "name": "KashemAli",
+              "name": "Kashem Ali",
               "children": [
                 {
                   "name": "Karim",
@@ -424,7 +424,7 @@
                   ]
                 },
                 {
-                  "name": "KolimUddin",
+                  "name": "Kolim Uddin",
                   "children": [
                     {
                       "name": "Bablu",
@@ -471,7 +471,7 @@
                       "name": "Rasel"
                     },
                     {
-                      "name": "RaselVai"
+                      "name": "Rasel Vai"
                     }
                   ]
                 },
@@ -555,13 +555,13 @@
           ]
         },
         {
-          "name": "SayedAli",
+          "name": "Sayed Ali",
           "children": [
             {
-              "name": "AbdulAziz",
+              "name": "Abdul Aziz",
               "children": [
                 {
-                  "name": "AbdulHaque",
+                  "name": "Abdul Haque",
                   "children": [
                     {
                       "name": "1"
@@ -575,7 +575,7 @@
                   ]
                 },
                 {
-                  "name": "AbdulMajid",
+                  "name": "Abdul Majid",
                   "children": [
                     {
                       "name": "Altab"
@@ -595,7 +595,7 @@
                   ]
                 },
                 {
-                  "name": "AbdulMotaleb",
+                  "name": "Abdul Motaleb",
                   "children": [
                     {
                       "name": "Liton"
@@ -606,7 +606,7 @@
                   ]
                 },
                 {
-                  "name": "AbdurRauf",
+                  "name": "Abdur Rauf",
                   "children": [
                     {
                       "name": "Kislu"
@@ -627,10 +627,10 @@
               ]
             },
             {
-              "name": "AttabUddin",
+              "name": "Attab Uddin",
               "children": [
                 {
-                  "name": "AbdulKader",
+                  "name": "Abdul Kader",
                   "children": [
                     {
                       "name": "Babor"
@@ -658,7 +658,7 @@
                   ]
                 },
                 {
-                  "name": "AbulHosen"
+                  "name": "Abul Hosen"
                 },
                 {
                   "name": "Asad",
@@ -667,7 +667,7 @@
                       "name": "Raju"
                     },
                     {
-                      "name": "RajuVai"
+                      "name": "Raju Vai"
                     }
                   ]
                 },
@@ -700,7 +700,7 @@
                       "name": "Shapla"
                     },
                     {
-                      "name": "ShaplaVai"
+                      "name": "Shapla Vai"
                     }
                   ]
                 },
@@ -713,7 +713,7 @@
                   ]
                 },
                 {
-                  "name": "NasirUddin",
+                  "name": "Nasir Uddin",
                   "children": [
                     {
                       "name": "3"
@@ -730,7 +730,7 @@
                   ]
                 },
                 {
-                  "name": "RahimUddin",
+                  "name": "Rahim Uddin",
                   "children": [
                     {
                       "name": "Dolon"
@@ -752,27 +752,27 @@
               ]
             },
             {
-              "name": "OhedAli",
+              "name": "Ohed Ali",
               "children": [
                 {
-                  "name": "AbdulGafur",
+                  "name": "Abdul Gafur",
                   "children": [
                     {
-                      "name": "AbdulKabir"
+                      "name": "Abdul Kabir"
                     },
                     {
-                      "name": "AbdulLatif"
+                      "name": "Abdul Latif"
                     },
                     {
-                      "name": "AbdurRafiq"
+                      "name": "Abdur Rafiq"
                     },
                     {
-                      "name": "AbdusSafiq"
+                      "name": "Abdus Safiq"
                     }
                   ]
                 },
                 {
-                  "name": "AbdusSamad",
+                  "name": "Abdus Samad",
                   "children": [
                     {
                       "name": "Alam"
@@ -789,7 +789,7 @@
                   ]
                 },
                 {
-                  "name": "ChanMia",
+                  "name": "Chan Mia",
                   "children": [
                     {
                       "name": "1"
@@ -797,7 +797,7 @@
                   ]
                 },
                 {
-                  "name": "NajirUddin",
+                  "name": "Najir Uddin",
                   "children": [
                     {
                       "name": "Atiq"
@@ -809,7 +809,7 @@
           ]
         },
         {
-          "name": "UmedAli",
+          "name": "Umed Ali",
           "data": "HI!! This is a Testing File\nNothing to say\nRight"
         }
       ]
